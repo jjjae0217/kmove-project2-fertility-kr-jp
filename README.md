@@ -424,7 +424,7 @@ pip install pandas numpy matplotlib scikit-learn xgboost shap statsmodels
 
 | 이름 | 역할 |
 |---|---|
-| 김주영 | 팀장(PM) · 머신러닝 모델링<br>일정·이슈 관리, 기획서·WBS 작성, 요인 분석 모델(모델 A)·SHAP 해석, 내년 예측 모델(모델 B) |
+| 김주영 | 머신러닝 모델링<br>일정·이슈 관리, 기획서·WBS 작성, 요인 분석 모델(모델 A)·SHAP 해석, 내년 예측 모델(모델 B) |
 | 한지용 | 데이터 수집 · 전처리<br>데이터 출처 조사, 한국(KOSIS)·국가(World Bank) 데이터 수집, 키 통일, 패널 구축·검증 |
 | 전정재 | 일본 데이터 · DB · EDA<br>일본(e-Stat) 데이터 수집, 단위 통일·보간, MySQL DB 구축, 탐색적 분석, 노트북 정리 |
 | 권준 | 시계열 예측 · 시각화 · 보고<br>국가 시계열 예측(ETS·ARIMA), Power BI 대시보드, 결과 보고서, 발표 자료 |
