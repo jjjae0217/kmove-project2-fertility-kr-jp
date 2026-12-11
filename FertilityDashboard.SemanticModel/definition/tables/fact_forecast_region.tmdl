@@ -1,0 +1,137 @@
+table fact_forecast_region
+	lineageTag: 2fee3550-69dc-4bae-bf19-8b59f32ba539
+
+	measure '2025 실적' = AVERAGE(fact_forecast_region[tfr_2025])
+		formatString: 0.00
+		lineageTag: a92b517e-c56a-4b92-95d8-ca9c8d315d04
+
+	measure '2026 예측' = AVERAGE(fact_forecast_region[pred_2026])
+		formatString: 0.00
+		lineageTag: 771caa2d-d63a-4f67-98b6-838d89df513c
+
+	measure '예측 변화' = AVERAGE(fact_forecast_region[change])
+		formatString: +0.000;-0.000;0.000
+		lineageTag: fff8dc1c-fe1d-4eb8-9fc6-8e7c0fb7da97
+
+	measure '한국 2026 상승 예측 지역' = VAR up = CALCULATE(COUNTROWS(fact_forecast_region), fact_forecast_region[country] = "KR", fact_forecast_region[change] > 0) + 0 VAR n = CALCULATE(COUNTROWS(fact_forecast_region), fact_forecast_region[country] = "KR") RETURN FORMAT(up, "0") & " / " & FORMAT(n, "0")
+		lineageTag: 768645ec-9504-4049-bf47-fc241c5a50ee
+
+	measure '일본 2026 상승 예측 지역' = VAR up = CALCULATE(COUNTROWS(fact_forecast_region), fact_forecast_region[country] = "JP", fact_forecast_region[change] > 0) + 0 VAR n = CALCULATE(COUNTROWS(fact_forecast_region), fact_forecast_region[country] = "JP") RETURN FORMAT(up, "0") & " / " & FORMAT(n, "0")
+		lineageTag: 4b4b57f6-b770-42ee-87a8-fb570a57f27a
+
+	column region_id
+		dataType: string
+		lineageTag: 44997510-edb0-412f-b187-d949216a904f
+		summarizeBy: none
+		sourceColumn: region_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column country
+		dataType: string
+		lineageTag: 0f91c492-a02d-4899-bec0-b6f2c9f4a435
+		summarizeBy: none
+		sourceColumn: country
+
+		annotation SummarizationSetBy = Automatic
+
+	column tfr_2025
+		dataType: double
+		lineageTag: b91997c6-0e2d-407c-b797-09de3ac47e0b
+		summarizeBy: sum
+		sourceColumn: tfr_2025
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column pred_xgb
+		dataType: double
+		lineageTag: 69c298d6-3a49-43e1-8a2c-297c5a135627
+		summarizeBy: sum
+		sourceColumn: pred_xgb
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column pred_lin
+		dataType: double
+		lineageTag: fcd49e40-f80e-4420-a605-504ff5a24c34
+		summarizeBy: sum
+		sourceColumn: pred_lin
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column pred_2026
+		dataType: double
+		lineageTag: 54b21852-509c-428e-8344-4cf27cd6fd2b
+		summarizeBy: sum
+		sourceColumn: pred_2026
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column lower_80
+		dataType: double
+		lineageTag: 4d0f3047-f114-44d2-b4c8-35372abe38d1
+		summarizeBy: sum
+		sourceColumn: lower_80
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column upper_80
+		dataType: double
+		lineageTag: b74143ee-4ab6-486d-b20c-45b13759d973
+		summarizeBy: sum
+		sourceColumn: upper_80
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column change
+		dataType: double
+		lineageTag: 831ee4b8-94eb-47da-82d1-2e986498ffb4
+		summarizeBy: sum
+		sourceColumn: change
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column direction
+		dataType: string
+		lineageTag: 1ef1651a-6ba0-4770-89ae-a48356d513b6
+		summarizeBy: none
+		sourceColumn: direction
+
+		annotation SummarizationSetBy = Automatic
+
+	column marriage_imputed
+		dataType: boolean
+		formatString: """TRUE"";""TRUE"";""FALSE"""
+		lineageTag: e001fb56-c87a-4f1d-b702-7a61ffa65439
+		summarizeBy: none
+		sourceColumn: marriage_imputed
+
+		annotation SummarizationSetBy = Automatic
+
+	partition fact_forecast_region = m
+		mode: import
+		source =
+				let
+				  소스 = Excel.Workbook(File.Contents("C:\Users\user\Desktop\한일출산율_ML프로젝트\powerbi\fertility_powerbi_data.xlsx"), null, true),
+				  #"탐색 1" = 소스{[Item = "fact_forecast_region", Kind = "Sheet"]}[Data],
+				  #"승격된 헤더" = Table.PromoteHeaders(#"탐색 1", [PromoteAllScalars = true]),
+				  #"변경된 열 유형" = Table.TransformColumnTypes(#"승격된 헤더", {{"region_id", type text}, {"country", type text}, {"tfr_2025", type number}, {"pred_xgb", type number}, {"pred_lin", type number}, {"pred_2026", type number}, {"lower_80", type number}, {"upper_80", type number}, {"change", type number}, {"direction", type text}, {"marriage_imputed", type logical}}, "ko")
+				in
+				  #"변경된 열 유형"
+
+	annotation PBI_ResultType = Table
+

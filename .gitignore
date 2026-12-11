@@ -1,0 +1,29 @@
+**/.pbi/localSettings.json
+**/.pbi/cache.abf
+
+# Existing Power BI exclusions
+**/.pbi/localSettings.json
+**/.pbi/cache.abf
+
+# Python cache
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Logs and temporary files
+*.log
+*.tmp
+
+# OS generated files
+.DS_Store
+Thumbs.db

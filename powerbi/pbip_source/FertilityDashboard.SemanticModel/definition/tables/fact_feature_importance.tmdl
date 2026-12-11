@@ -1,0 +1,96 @@
+table fact_feature_importance
+	lineageTag: cdf45684-e665-4861-8383-d12eaa245b40
+
+	measure '중요도(%)' = SUM(fact_feature_importance[중요도 비중])
+		formatString: 0.0
+		lineageTag: a14f5439-0373-44ce-9d83-c2c4558a90a1
+
+	column '범위 정렬' = SWITCH(fact_feature_importance[country], "KR", 1, "JP", 2, 3)
+		dataType: int64
+		lineageTag: fd0ba706-b23f-4290-80ee-42c31b706040
+		summarizeBy: none
+
+	column '모델 구분'
+		dataType: string
+		lineageTag: e9ceeb65-4125-45a5-ad05-4f4d6049b8b9
+		summarizeBy: none
+		sourceColumn: model
+
+		annotation SummarizationSetBy = Automatic
+
+	column '모델 범위'
+		dataType: string
+		sortByColumn: '범위 정렬'
+		lineageTag: dbb0ad2e-812a-4a60-a197-37c33bdce217
+		summarizeBy: none
+		sourceColumn: scope
+
+		annotation SummarizationSetBy = Automatic
+
+	column country
+		dataType: string
+		lineageTag: 5219e6da-d8e8-46d4-84d3-089b6e431214
+		summarizeBy: none
+		sourceColumn: country
+
+		annotation SummarizationSetBy = Automatic
+
+	column feature
+		dataType: string
+		lineageTag: d0156a0b-716b-4030-8142-11cc12693aec
+		summarizeBy: none
+		sourceColumn: feature
+
+		annotation SummarizationSetBy = Automatic
+
+	column '변수'
+		dataType: string
+		lineageTag: 9839d371-649e-4d98-8c5e-ad18777e75c5
+		summarizeBy: none
+		sourceColumn: feature_ko
+
+		annotation SummarizationSetBy = Automatic
+
+	column mean_abs_shap
+		dataType: double
+		lineageTag: a245d1b8-3d3e-4a54-b8df-cde5c0246f3b
+		summarizeBy: sum
+		sourceColumn: mean_abs_shap
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column '중요도 비중'
+		dataType: double
+		lineageTag: b42b5c08-524c-491e-9b81-6f25fbef41ab
+		summarizeBy: sum
+		sourceColumn: share_pct
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column std_coef
+		dataType: double
+		lineageTag: faa826a5-51dd-45cd-b766-fece287d0204
+		summarizeBy: sum
+		sourceColumn: std_coef
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition fact_feature_importance = m
+		mode: import
+		source =
+				let
+				  소스 = Excel.Workbook(File.Contents("C:\Users\user\Desktop\한일출산율_ML프로젝트\powerbi\fertility_powerbi_data.xlsx"), null, true),
+				  #"탐색 1" = 소스{[Item = "fact_feature_importance", Kind = "Sheet"]}[Data],
+				  #"승격된 헤더" = Table.PromoteHeaders(#"탐색 1", [PromoteAllScalars = true]),
+				  #"변경된 열 유형" = Table.TransformColumnTypes(#"승격된 헤더", {{"model", type text}, {"scope", type text}, {"country", type text}, {"feature", type text}, {"feature_ko", type text}, {"mean_abs_shap", type number}, {"share_pct", type number}, {"std_coef", type number}}, "ko")
+				in
+				  #"변경된 열 유형"
+
+	annotation PBI_ResultType = Table
+

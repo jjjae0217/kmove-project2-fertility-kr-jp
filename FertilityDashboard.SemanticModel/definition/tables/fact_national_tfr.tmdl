@@ -1,0 +1,131 @@
+table fact_national_tfr
+	lineageTag: aaac77ae-307e-4384-bae0-c7e37d5afc52
+
+	measure '한국 실적' = CALCULATE(SUM(fact_national_tfr[tfr_actual]), fact_national_tfr[country] = "KR")
+		formatString: 0.00
+		lineageTag: ec675363-c1cc-48b4-8905-e3e5d1bfe4c1
+
+	measure '한국 예측' = CALCULATE(SUM(fact_national_tfr[tfr_forecast]), fact_national_tfr[country] = "KR")
+		formatString: 0.00
+		lineageTag: b22759e4-f4ad-4ce8-8c72-15ed00a2d3a7
+
+	measure '일본 실적' = CALCULATE(SUM(fact_national_tfr[tfr_actual]), fact_national_tfr[country] = "JP")
+		formatString: 0.00
+		lineageTag: d6ab1dfe-6f52-4927-88b5-3267fbbf2f6d
+
+	measure '일본 예측' = CALCULATE(SUM(fact_national_tfr[tfr_forecast]), fact_national_tfr[country] = "JP")
+		formatString: 0.00
+		lineageTag: 266e3ae9-7d69-4a78-a597-4c17918299e2
+
+	measure '한국 2025 합계출산율' = CALCULATE(SUM(fact_national_tfr[tfr_actual]), fact_national_tfr[country] = "KR", fact_national_tfr[연도] = 2025)
+		formatString: 0.00
+		lineageTag: 9d9f23b2-3b47-4c8f-a981-ce0e9b4a9c74
+
+	measure '일본 2025 합계출산율' = CALCULATE(SUM(fact_national_tfr[tfr_actual]), fact_national_tfr[country] = "JP", fact_national_tfr[연도] = 2025)
+		formatString: 0.00
+		lineageTag: 51be1a2f-e143-4617-a46f-4a63556d15cc
+
+	measure '한국 2030 예측' = CALCULATE(SUM(fact_national_tfr[tfr_forecast]), fact_national_tfr[country] = "KR", fact_national_tfr[연도] = 2030)
+		formatString: 0.00
+		lineageTag: 2389ff3e-9e0a-4602-bf37-3b8a4493933b
+
+	measure '일본 2030 예측' = CALCULATE(SUM(fact_national_tfr[tfr_forecast]), fact_national_tfr[country] = "JP", fact_national_tfr[연도] = 2030)
+		formatString: 0.00
+		lineageTag: dc12c6cf-edcc-4cc7-8e87-2f439f1beca9
+
+	column country
+		dataType: string
+		lineageTag: 4199a3f1-cfdb-44f3-9612-6dc3d2036ed2
+		summarizeBy: none
+		sourceColumn: country
+
+		annotation SummarizationSetBy = Automatic
+
+	column 국가명
+		dataType: string
+		lineageTag: 1cc47538-8436-4f79-bd53-bec7051df59f
+		summarizeBy: none
+		sourceColumn: country_name
+
+		annotation SummarizationSetBy = Automatic
+
+	column 연도
+		dataType: int64
+		formatString: 0
+		lineageTag: 9c1609d0-0b45-49a7-a114-b2f0fc90803f
+		summarizeBy: none
+		sourceColumn: year
+
+		annotation SummarizationSetBy = Automatic
+
+	column 구분
+		dataType: string
+		lineageTag: 7875100b-47cd-4fab-a47b-729054fbb485
+		summarizeBy: none
+		sourceColumn: type
+
+		annotation SummarizationSetBy = Automatic
+
+	column tfr
+		dataType: double
+		lineageTag: 6ad62cb9-7fc7-4e72-b661-63d2b9530347
+		summarizeBy: sum
+		sourceColumn: tfr
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column tfr_actual
+		dataType: double
+		lineageTag: 1d28127f-354d-4d1f-ab46-9ece10c3fa09
+		summarizeBy: sum
+		sourceColumn: tfr_actual
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column tfr_forecast
+		dataType: double
+		lineageTag: 9f9e1c8a-0029-4c1a-8139-386e8ceb8c07
+		summarizeBy: sum
+		sourceColumn: tfr_forecast
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column lower_80
+		dataType: double
+		lineageTag: 987d9cc8-84fa-43a9-92c4-0830a9f917cd
+		summarizeBy: sum
+		sourceColumn: lower_80
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column upper_80
+		dataType: double
+		lineageTag: f640780b-c699-4d55-84a6-b658d1727763
+		summarizeBy: sum
+		sourceColumn: upper_80
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition fact_national_tfr = m
+		mode: import
+		source =
+				let
+				  소스 = Excel.Workbook(File.Contents("C:\Users\user\Desktop\한일출산율_ML프로젝트\powerbi\fertility_powerbi_data.xlsx"), null, true),
+				  #"탐색 1" = 소스{[Item = "fact_national_tfr", Kind = "Sheet"]}[Data],
+				  #"승격된 헤더" = Table.PromoteHeaders(#"탐색 1", [PromoteAllScalars = true]),
+				  #"변경된 열 유형" = Table.TransformColumnTypes(#"승격된 헤더", {{"country", type text}, {"country_name", type text}, {"year", Int64.Type}, {"type", type text}, {"tfr", type number}, {"tfr_actual", type number}, {"tfr_forecast", type number}, {"lower_80", type number}, {"upper_80", type number}}, "ko")
+				in
+				  #"변경된 열 유형"
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,18 @@
+relationship AutoDetected_62bc9c7d-9027-4893-95e8-fec9f52ffaef
+	fromColumn: fact_region_year.region_id
+	toColumn: dim_region.region_id
+
+relationship AutoDetected_ce2e5ae5-9d09-4988-914f-0ad64ff4e1f7
+	crossFilteringBehavior: bothDirections
+	fromCardinality: one
+	fromColumn: fact_forecast_region.region_id
+	toColumn: dim_region.region_id
+
+relationship AutoDetected_cc3bca87-a179-45fd-99ae-a2a5f53935ba
+	fromColumn: fact_backtest_region.region_id
+	toColumn: dim_region.region_id
+
+relationship AutoDetected_da5ab362-9332-4a4c-9d57-adebda00c1bb
+	fromColumn: fact_shap_points.region_id
+	toColumn: dim_region.region_id
+

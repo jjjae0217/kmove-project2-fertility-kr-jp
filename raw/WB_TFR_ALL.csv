@@ -1,0 +1,796 @@
+iso3,name,year,tfr
+AFE,"Africa Eastern and Southern",2024,4.16404379125111
+AFE,"Africa Eastern and Southern",2023,4.22386057727533
+AFE,"Africa Eastern and Southern",2022,4.28707989151235
+AFW,"Africa Western and Central",2024,4.41645027493679
+AFW,"Africa Western and Central",2023,4.49819642332456
+AFW,"Africa Western and Central",2022,4.56381660302177
+ARB,"Arab World",2024,3.05741457915216
+ARB,"Arab World",2023,3.08975083762374
+ARB,"Arab World",2022,3.10776674481051
+CSS,"Caribbean small states",2024,1.82976813968826
+CSS,"Caribbean small states",2023,1.83168008600287
+CSS,"Caribbean small states",2022,1.83848523008097
+CEB,"Central Europe and the Baltics",2024,1.30912544338199
+CEB,"Central Europe and the Baltics",2023,1.39667191135418
+CEB,"Central Europe and the Baltics",2022,1.49491038712396
+EAR,"Early-demographic dividend",2024,2.28020089221422
+EAR,"Early-demographic dividend",2023,2.29816654586579
+EAR,"Early-demographic dividend",2022,2.3189517975754
+EAS,"East Asia & Pacific",2024,1.34088497482886
+EAS,"East Asia & Pacific",2023,1.33559055994181
+EAS,"East Asia & Pacific",2022,1.36274892222911
+EAP,"East Asia & Pacific (excluding high income)",2024,1.36829193691809
+EAP,"East Asia & Pacific (excluding high income)",2023,1.36140449889156
+EAP,"East Asia & Pacific (excluding high income)",2022,1.38552648865081
+TEA,"East Asia & Pacific (IDA & IBRD countries)",2024,1.36313000886682
+TEA,"East Asia & Pacific (IDA & IBRD countries)",2023,1.35619349886656
+TEA,"East Asia & Pacific (IDA & IBRD countries)",2022,1.38038247288067
+EMU,"Euro area",2024,1.3534453467622
+EMU,"Euro area",2023,1.38484353050167
+EMU,"Euro area",2022,1.44660768405439
+ECS,"Europe & Central Asia",2024,1.55340850837664
+ECS,"Europe & Central Asia",2023,1.57800237204399
+ECS,"Europe & Central Asia",2022,1.61697776919436
+ECA,"Europe & Central Asia (excluding high income)",2024,1.96181371551687
+ECA,"Europe & Central Asia (excluding high income)",2023,1.98425254275538
+ECA,"Europe & Central Asia (excluding high income)",2022,1.99842365385872
+TEC,"Europe & Central Asia (IDA & IBRD countries)",2024,1.70504851585081
+TEC,"Europe & Central Asia (IDA & IBRD countries)",2023,1.72488017428387
+TEC,"Europe & Central Asia (IDA & IBRD countries)",2022,1.74847147152068
+EUU,"European Union",2024,1.34087000671597
+EUU,"European Union",2023,1.3837480486422
+EUU,"European Union",2022,1.45486807707711
+FCV,"Fragility, Conflict, and Violence (FCV) situations",2024,3.92007704985975
+FCV,"Fragility, Conflict, and Violence (FCV) situations",2023,3.97444025711438
+FCV,"Fragility, Conflict, and Violence (FCV) situations",2022,4.0085701727377
+HPC,"Heavily indebted poor countries (HIPC)",2024,4.40964811260255
+HPC,"Heavily indebted poor countries (HIPC)",2023,4.47760931802155
+HPC,"Heavily indebted poor countries (HIPC)",2022,4.54654565139968
+,"High income",2024,1.42497638838309
+,"High income",2023,1.43489677982464
+,"High income",2022,1.47492660726585
+IBD,"IBRD only",2024,1.7140664225305
+IBD,"IBRD only",2023,1.71695529254296
+IBD,"IBRD only",2022,1.7360484586157
+IBT,"IDA & IBRD total",2024,2.29986633914999
+IBT,"IDA & IBRD total",2023,2.30769844385431
+IBT,"IDA & IBRD total",2022,2.32428407879578
+IDB,"IDA blend",2024,3.84144000700748
+IDB,"IDA blend",2023,3.90689986940718
+IDB,"IDA blend",2022,3.95818893362032
+IDX,"IDA only",2024,3.76091745047495
+IDX,"IDA only",2023,3.8082007790831
+IDX,"IDA only",2022,3.85188953635255
+IDA,"IDA total",2024,3.78848195005015
+IDA,"IDA total",2023,3.84199268487146
+IDA,"IDA total",2022,3.88830300560101
+LTE,"Late-demographic dividend",2024,1.27231640042738
+LTE,"Late-demographic dividend",2023,1.26864948775251
+LTE,"Late-demographic dividend",2022,1.29478138713046
+LCN,"Latin America & Caribbean",2024,1.78557435495839
+LCN,"Latin America & Caribbean",2023,1.79509415879954
+LCN,"Latin America & Caribbean",2022,1.81210662375359
+LAC,"Latin America & Caribbean (excluding high income)",2024,1.81258696338799
+LAC,"Latin America & Caribbean (excluding high income)",2023,1.82170358786028
+LAC,"Latin America & Caribbean (excluding high income)",2022,1.83683710959786
+TLA,"Latin America & the Caribbean (IDA & IBRD countries)",2024,1.79422126534979
+TLA,"Latin America & the Caribbean (IDA & IBRD countries)",2023,1.80414192300781
+TLA,"Latin America & the Caribbean (IDA & IBRD countries)",2022,1.82203190749137
+LDC,"Least developed countries: UN classification",2024,3.91090237141104
+LDC,"Least developed countries: UN classification",2023,3.96112424917373
+LDC,"Least developed countries: UN classification",2022,4.00757222184042
+LMY,"Low & middle income",2024,2.3289808274605
+LMY,"Low & middle income",2023,2.33674419294898
+LMY,"Low & middle income",2022,2.35291654300483
+,"Low income",2024,4.46383636906266
+,"Low income",2023,4.53491554555654
+,"Low income",2022,4.60370830926759
+,"Lower middle income",2024,2.61828078301417
+,"Lower middle income",2023,2.64147925137803
+,"Lower middle income",2022,2.66360467606375
+MEA,"Middle East, North Africa, Afghanistan & Pakistan",2024,2.97597018598226
+MEA,"Middle East, North Africa, Afghanistan & Pakistan",2023,3.00810110726487
+MEA,"Middle East, North Africa, Afghanistan & Pakistan",2022,3.03344296601144
+MNA,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",2024,3.04961747732347
+MNA,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",2023,3.08429933241737
+MNA,"Middle East, North Africa, Afghanistan & Pakistan (excluding high income)",2022,3.11585080940198
+TMN,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",2024,3.04816260323066
+TMN,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",2023,3.08266683185516
+TMN,"Middle East, North Africa, Afghanistan & Pakistan (IDA & IBRD)",2022,3.11399696821534
+MIC,"Middle income",2024,2.07123959541259
+MIC,"Middle income",2023,2.07783594445476
+MIC,"Middle income",2022,2.09468065706992
+NAC,"North America",2024,1.58553507990607
+NAC,"North America",2023,1.5795114200617
+NAC,"North America",2022,1.62341394358005
+OED,"OECD members",2024,1.47751261883453
+OED,"OECD members",2023,1.49322582670193
+OED,"OECD members",2022,1.54692491605884
+OSS,"Other small states",2024,2.01596667994834
+OSS,"Other small states",2023,2.03998731840646
+OSS,"Other small states",2022,2.06944285024068
+PSS,"Pacific island small states",2024,3.00590037111189
+PSS,"Pacific island small states",2023,3.02800394339178
+PSS,"Pacific island small states",2022,3.06729870639623
+PST,"Post-demographic dividend",2024,1.38617793642855
+PST,"Post-demographic dividend",2023,1.3972378902435
+PST,"Post-demographic dividend",2022,1.4415122069188
+PRE,"Pre-demographic dividend",2024,4.48545615858786
+PRE,"Pre-demographic dividend",2023,4.55956571208229
+PRE,"Pre-demographic dividend",2022,4.6286765840402
+SST,"Small states",2024,2.10677723466158
+SST,"Small states",2023,2.12416179232398
+SST,"Small states",2022,2.14851609629362
+SAS,"South Asia",2024,1.98099187797599
+SAS,"South Asia",2023,1.99556441998933
+SAS,"South Asia",2022,2.01401171309975
+TSA,"South Asia (IDA & IBRD)",2024,1.98099187797599
+TSA,"South Asia (IDA & IBRD)",2023,1.99556441998933
+TSA,"South Asia (IDA & IBRD)",2022,2.01401171309975
+SSF,"Sub-Saharan Africa",2024,4.26419372272935
+SSF,"Sub-Saharan Africa",2023,4.33256591809805
+SSF,"Sub-Saharan Africa",2022,4.39663166218222
+SSA,"Sub-Saharan Africa (excluding high income)",2024,4.26440302699369
+SSA,"Sub-Saharan Africa (excluding high income)",2023,4.33275535683473
+SSA,"Sub-Saharan Africa (excluding high income)",2022,4.39683111818105
+TSS,"Sub-Saharan Africa (IDA & IBRD countries)",2024,4.26419372272935
+TSS,"Sub-Saharan Africa (IDA & IBRD countries)",2023,4.33256591809805
+TSS,"Sub-Saharan Africa (IDA & IBRD countries)",2022,4.39663166218222
+,"Upper middle income",2024,1.51796608157636
+,"Upper middle income",2023,1.51662738157545
+,"Upper middle income",2022,1.53824580373454
+WLD,"World",2024,2.18831256131236
+WLD,"World",2023,2.1956672724205
+WLD,"World",2022,2.21501840126655
+AFG,"Afghanistan",2024,4.761
+AFG,"Afghanistan",2023,4.84
+AFG,"Afghanistan",2022,4.932
+ALB,"Albania",2024,1.341
+ALB,"Albania",2023,1.348
+ALB,"Albania",2022,1.355
+DZA,"Algeria",2024,2.723
+DZA,"Algeria",2023,2.766
+DZA,"Algeria",2022,2.817
+ASM,"American Samoa",2024,2.267
+ASM,"American Samoa",2023,2.286
+ASM,"American Samoa",2022,2.305
+AND,"Andorra",2024,1.087
+AND,"Andorra",2023,1.082
+AND,"Andorra",2022,1.071
+AGO,"Angola",2024,5.048
+AGO,"Angola",2023,5.124
+AGO,"Angola",2022,5.209
+ATG,"Antigua and Barbuda",2024,1.582
+ATG,"Antigua and Barbuda",2023,1.578
+ATG,"Antigua and Barbuda",2022,1.58
+ARG,"Argentina",2024,1.504
+ARG,"Argentina",2023,1.5
+ARG,"Argentina",2022,1.482
+ARM,"Armenia",2024,1.7
+ARM,"Armenia",2023,1.9
+ARM,"Armenia",2022,1.7
+ABW,"Aruba",2024,1.606
+ABW,"Aruba",2023,1.602
+ABW,"Aruba",2022,1.615
+AUS,"Australia",2024,1.481
+AUS,"Australia",2023,1.499
+AUS,"Australia",2022,1.63
+AUT,"Austria",2024,1.31
+AUT,"Austria",2023,1.32
+AUT,"Austria",2022,1.41
+AZE,"Azerbaijan",2024,1.43
+AZE,"Azerbaijan",2023,1.55
+AZE,"Azerbaijan",2022,1.67
+BHS,"Bahamas, The",2024,1.374
+BHS,"Bahamas, The",2023,1.373
+BHS,"Bahamas, The",2022,1.379
+BHR,"Bahrain",2024,1.805
+BHR,"Bahrain",2023,1.824
+BHR,"Bahrain",2022,1.839
+BGD,"Bangladesh",2024,2.138
+BGD,"Bangladesh",2023,2.163
+BGD,"Bangladesh",2022,2.179
+BRB,"Barbados",2024,1.708
+BRB,"Barbados",2023,1.708
+BRB,"Barbados",2022,1.712
+BLR,"Belarus",2024,1.217
+BLR,"Belarus",2023,1.208
+BLR,"Belarus",2022,1.326
+BEL,"Belgium",2024,1.44
+BEL,"Belgium",2023,1.47
+BEL,"Belgium",2022,1.53
+BLZ,"Belize",2024,2.021
+BLZ,"Belize",2023,2.007
+BLZ,"Belize",2022,1.949
+BEN,"Benin",2024,4.48
+BEN,"Benin",2023,4.556
+BEN,"Benin",2022,4.634
+BMU,"Bermuda",2024,1.405
+BMU,"Bermuda",2023,1.401
+BMU,"Bermuda",2022,1.397
+BTN,"Bhutan",2024,1.449
+BTN,"Bhutan",2023,1.462
+BTN,"Bhutan",2022,1.478
+BOL,"Bolivia",2024,2.523
+BOL,"Bolivia",2023,2.547
+BOL,"Bolivia",2022,2.584
+BIH,"Bosnia and Herzegovina",2024,1.492
+BIH,"Bosnia and Herzegovina",2023,1.486
+BIH,"Bosnia and Herzegovina",2022,1.481
+BWA,"Botswana",2024,2.703
+BWA,"Botswana",2023,2.732
+BWA,"Botswana",2022,2.785
+BRA,"Brazil",2024,1.614
+BRA,"Brazil",2023,1.619
+BRA,"Brazil",2022,1.629
+VGB,"British Virgin Islands",2024,1.048
+VGB,"British Virgin Islands",2023,1.045
+VGB,"British Virgin Islands",2022,1.025
+BRN,"Brunei Darussalam",2024,1.731
+BRN,"Brunei Darussalam",2023,1.747
+BRN,"Brunei Darussalam",2022,1.764
+BGR,"Bulgaria",2024,1.72
+BGR,"Bulgaria",2023,1.81
+BGR,"Bulgaria",2022,1.78
+BFA,"Burkina Faso",2024,4.11
+BFA,"Burkina Faso",2023,4.186
+BFA,"Burkina Faso",2022,4.275
+BDI,"Burundi",2024,4.789
+BDI,"Burundi",2023,4.878
+BDI,"Burundi",2022,4.98
+CPV,"Cabo Verde",2024,1.511
+CPV,"Cabo Verde",2023,1.522
+CPV,"Cabo Verde",2022,1.533
+KHM,"Cambodia",2024,2.548
+KHM,"Cambodia",2023,2.579
+KHM,"Cambodia",2022,2.616
+CMR,"Cameroon",2024,4.261
+CMR,"Cameroon",2023,4.322
+CMR,"Cameroon",2022,4.397
+CAN,"Canada",2024,1.25
+CAN,"Canada",2023,1.27
+CAN,"Canada",2022,1.34
+CYM,"Cayman Islands",2024,1.525
+CYM,"Cayman Islands",2023,1.531
+CYM,"Cayman Islands",2022,1.541
+CAF,"Central African Republic",2024,5.954
+CAF,"Central African Republic",2023,6.012
+CAF,"Central African Republic",2022,6.023
+TCD,"Chad",2024,6.028
+TCD,"Chad",2023,6.12
+TCD,"Chad",2022,6.215
+CHI,"Channel Islands",2024,1.37
+CHI,"Channel Islands",2023,1.37
+CHI,"Channel Islands",2022,1.37
+CHL,"Chile",2024,1.14
+CHL,"Chile",2023,1.167
+CHL,"Chile",2022,1.255
+CHN,"China",2024,1.013
+CHN,"China",2023,0.999
+CHN,"China",2022,1.034
+COL,"Colombia",2024,1.634
+COL,"Colombia",2023,1.645
+COL,"Colombia",2022,1.663
+COM,"Comoros",2024,3.822
+COM,"Comoros",2023,3.878
+COM,"Comoros",2022,3.935
+COD,"Congo, Dem. Rep.",2024,5.981
+COD,"Congo, Dem. Rep.",2023,6.051
+COD,"Congo, Dem. Rep.",2022,6.106
+COG,"Congo, Rep.",2024,4.109
+COG,"Congo, Rep.",2023,4.157
+COG,"Congo, Rep.",2022,4.215
+CRI,"Costa Rica",2024,1.318
+CRI,"Costa Rica",2023,1.33
+CRI,"Costa Rica",2022,1.335
+CIV,"Cote d'Ivoire",2024,4.23
+CIV,"Cote d'Ivoire",2023,4.283
+CIV,"Cote d'Ivoire",2022,4.349
+HRV,"Croatia",2024,1.46
+HRV,"Croatia",2023,1.46
+HRV,"Croatia",2022,1.53
+CUB,"Cuba",2024,1.445
+CUB,"Cuba",2023,1.439
+CUB,"Cuba",2022,1.412
+CUW,"Curacao",2024,1.4
+CUW,"Curacao",2023,1.3
+CUW,"Curacao",2022,1.4
+CYP,"Cyprus",2024,1.38
+CYP,"Cyprus",2023,1.389
+CYP,"Cyprus",2022,1.393
+CZE,"Czechia",2024,1.36
+CZE,"Czechia",2023,1.46
+CZE,"Czechia",2022,1.64
+DNK,"Denmark",2024,1.47
+DNK,"Denmark",2023,1.5
+DNK,"Denmark",2022,1.55
+DJI,"Djibouti",2024,2.618
+DJI,"Djibouti",2023,2.609
+DJI,"Djibouti",2022,2.653
+DMA,"Dominica",2024,1.48
+DMA,"Dominica",2023,1.484
+DMA,"Dominica",2022,1.482
+DOM,"Dominican Republic",2024,2.222
+DOM,"Dominican Republic",2023,2.243
+DOM,"Dominican Republic",2022,2.267
+ECU,"Ecuador",2024,1.806
+ECU,"Ecuador",2023,1.823
+ECU,"Ecuador",2022,1.861
+EGY,"Egypt, Arab Rep.",2024,2.735
+EGY,"Egypt, Arab Rep.",2023,2.75
+EGY,"Egypt, Arab Rep.",2022,2.75
+SLV,"El Salvador",2024,1.768
+SLV,"El Salvador",2023,1.775
+SLV,"El Salvador",2022,1.785
+GNQ,"Equatorial Guinea",2024,4.116
+GNQ,"Equatorial Guinea",2023,4.081
+GNQ,"Equatorial Guinea",2022,4.17
+ERI,"Eritrea",2024,3.68
+ERI,"Eritrea",2023,3.713
+ERI,"Eritrea",2022,3.786
+EST,"Estonia",2024,1.18
+EST,"Estonia",2023,1.31
+EST,"Estonia",2022,1.41
+SWZ,"Eswatini",2024,2.718
+SWZ,"Eswatini",2023,2.753
+SWZ,"Eswatini",2022,2.801
+ETH,"Ethiopia",2024,3.909
+ETH,"Ethiopia",2023,3.989
+ETH,"Ethiopia",2022,4.082
+FRO,"Faroe Islands",2024,1.9129
+FRO,"Faroe Islands",2023,1.8676
+FRO,"Faroe Islands",2022,2.0788
+FJI,"Fiji",2024,2.27
+FJI,"Fiji",2023,2.281
+FJI,"Fiji",2022,2.305
+FIN,"Finland",2024,1.25
+FIN,"Finland",2023,1.26
+FIN,"Finland",2022,1.32
+FRA,"France",2024,1.61
+FRA,"France",2023,1.66
+FRA,"France",2022,1.78
+PYF,"French Polynesia",2024,1.491
+PYF,"French Polynesia",2023,1.501
+PYF,"French Polynesia",2022,1.515
+GAB,"Gabon",2024,3.592
+GAB,"Gabon",2023,3.647
+GAB,"Gabon",2022,3.712
+GMB,"Gambia, The",2024,3.907
+GMB,"Gambia, The",2023,4.006
+GMB,"Gambia, The",2022,4.078
+GEO,"Georgia",2024,1.802
+GEO,"Georgia",2023,1.81
+GEO,"Georgia",2022,1.82
+DEU,"Germany",2024,1.36
+DEU,"Germany",2023,1.39
+DEU,"Germany",2022,1.455
+GHA,"Ghana",2024,3.344
+GHA,"Ghana",2023,3.397
+GHA,"Ghana",2022,3.434
+GIB,"Gibraltar",2024,1.885
+GIB,"Gibraltar",2023,1.888
+GIB,"Gibraltar",2022,1.895
+GRC,"Greece",2024,1.24
+GRC,"Greece",2023,1.26
+GRC,"Greece",2022,1.32
+GRL,"Greenland",2024,1.706
+GRL,"Greenland",2023,1.769
+GRL,"Greenland",2022,1.818
+GRD,"Grenada",2024,1.472
+GRD,"Grenada",2023,1.487
+GRD,"Grenada",2022,1.502
+GUM,"Guam",2024,2.748
+GUM,"Guam",2023,2.781
+GUM,"Guam",2022,2.819
+GTM,"Guatemala",2024,2.287
+GTM,"Guatemala",2023,2.311
+GTM,"Guatemala",2022,2.343
+GIN,"Guinea",2024,4.131
+GIN,"Guinea",2023,4.217
+GIN,"Guinea",2022,4.303
+GNB,"Guinea-Bissau",2024,3.757
+GNB,"Guinea-Bissau",2023,3.836
+GNB,"Guinea-Bissau",2022,3.911
+GUY,"Guyana",2024,2.395
+GUY,"Guyana",2023,2.412
+GUY,"Guyana",2022,2.437
+HTI,"Haiti",2024,2.625
+HTI,"Haiti",2023,2.656
+HTI,"Haiti",2022,2.699
+HND,"Honduras",2024,2.476
+HND,"Honduras",2023,2.5
+HND,"Honduras",2022,2.522
+HKG,"Hong Kong SAR, China",2024,0.841
+HKG,"Hong Kong SAR, China",2023,0.751
+HKG,"Hong Kong SAR, China",2022,0.701
+HUN,"Hungary",2024,1.41
+HUN,"Hungary",2023,1.55
+HUN,"Hungary",2022,1.57
+ISL,"Iceland",2024,1.56
+ISL,"Iceland",2023,1.55
+ISL,"Iceland",2022,1.589
+IND,"India",2024,1.962
+IND,"India",2023,1.975
+IND,"India",2022,1.994
+IDN,"Indonesia",2024,2.115
+IDN,"Indonesia",2023,2.127
+IDN,"Indonesia",2022,2.149
+IRN,"Iran, Islamic Rep.",2024,1.684
+IRN,"Iran, Islamic Rep.",2023,1.695
+IRN,"Iran, Islamic Rep.",2022,1.704
+IRQ,"Iraq",2024,3.221
+IRQ,"Iraq",2023,3.249
+IRQ,"Iraq",2022,3.294
+IRL,"Ireland",2024,1.47
+IRL,"Ireland",2023,1.5
+IRL,"Ireland",2022,1.51
+IMN,"Isle of Man",2024,1.544
+IMN,"Isle of Man",2023,1.548
+IMN,"Isle of Man",2022,1.556
+ISR,"Israel",2024,2.87
+ISR,"Israel",2023,2.85
+ISR,"Israel",2022,2.89
+ITA,"Italy",2024,1.18
+ITA,"Italy",2023,1.21
+ITA,"Italy",2022,1.24
+JAM,"Jamaica",2024,1.351
+JAM,"Jamaica",2023,1.358
+JAM,"Jamaica",2022,1.372
+JPN,"Japan",2024,1.15
+JPN,"Japan",2023,1.2
+JPN,"Japan",2022,1.26
+JOR,"Jordan",2024,2.604
+JOR,"Jordan",2023,2.639
+JOR,"Jordan",2022,2.679
+KAZ,"Kazakhstan",2024,2.984
+KAZ,"Kazakhstan",2023,3.012
+KAZ,"Kazakhstan",2022,3.05
+KEN,"Kenya",2024,3.167
+KEN,"Kenya",2023,3.208
+KEN,"Kenya",2022,3.262
+KIR,"Kiribati",2024,3.124
+KIR,"Kiribati",2023,3.147
+KIR,"Kiribati",2022,3.182
+PRK,"Korea, Dem. People's Rep.",2024,1.784
+PRK,"Korea, Dem. People's Rep.",2023,1.78
+PRK,"Korea, Dem. People's Rep.",2022,1.797
+KOR,"Korea, Rep.",2024,0.748
+KOR,"Korea, Rep.",2023,0.721
+KOR,"Korea, Rep.",2022,0.778
+XKX,"Kosovo",2024,1.538
+XKX,"Kosovo",2023,1.545
+XKX,"Kosovo",2022,1.555
+KWT,"Kuwait",2024,1.56
+KWT,"Kuwait",2023,1.524
+KWT,"Kuwait",2022,1.546
+KGZ,"Kyrgyz Republic",2024,2.6
+KGZ,"Kyrgyz Republic",2023,2.7
+KGZ,"Kyrgyz Republic",2022,2.8
+LAO,"Lao PDR",2024,2.397
+LAO,"Lao PDR",2023,2.421
+LAO,"Lao PDR",2022,2.455
+LVA,"Latvia",2024,1.24
+LVA,"Latvia",2023,1.36
+LVA,"Latvia",2022,1.47
+LBN,"Lebanon",2024,2.227
+LBN,"Lebanon",2023,2.239
+LBN,"Lebanon",2022,2.263
+LSO,"Lesotho",2024,2.664
+LSO,"Lesotho",2023,2.694
+LSO,"Lesotho",2022,2.716
+LBR,"Liberia",2024,3.864
+LBR,"Liberia",2023,3.95
+LBR,"Liberia",2022,4.016
+LBY,"Libya",2024,2.298
+LBY,"Libya",2023,2.355
+LBY,"Libya",2022,2.402
+LIE,"Liechtenstein",2024,1.37
+LIE,"Liechtenstein",2023,1.45
+LIE,"Liechtenstein",2022,1.47
+LTU,"Lithuania",2024,1.11
+LTU,"Lithuania",2023,1.18
+LTU,"Lithuania",2022,1.27
+LUX,"Luxembourg",2024,1.25
+LUX,"Luxembourg",2023,1.25
+LUX,"Luxembourg",2022,1.31
+MAC,"Macao SAR, China",2024,0.582
+MAC,"Macao SAR, China",2023,0.586
+MAC,"Macao SAR, China",2022,0.68
+MDG,"Madagascar",2024,3.912
+MDG,"Madagascar",2023,3.972
+MDG,"Madagascar",2022,4.036
+MWI,"Malawi",2024,3.59
+MWI,"Malawi",2023,3.648
+MWI,"Malawi",2022,3.72
+MYS,"Malaysia",2024,1.543
+MYS,"Malaysia",2023,1.55
+MYS,"Malaysia",2022,1.55
+MDV,"Maldives",2024,1.56
+MDV,"Maldives",2023,1.575
+MDV,"Maldives",2022,1.583
+MLI,"Mali",2024,5.51
+MLI,"Mali",2023,5.614
+MLI,"Mali",2022,5.692
+MLT,"Malta",2024,1.01
+MLT,"Malta",2023,1.06
+MLT,"Malta",2022,1.08
+MHL,"Marshall Islands",2024,2.864
+MHL,"Marshall Islands",2023,2.919
+MHL,"Marshall Islands",2022,2.936
+MRT,"Mauritania",2024,4.625
+MRT,"Mauritania",2023,4.697
+MRT,"Mauritania",2022,4.77
+MUS,"Mauritius",2024,1.44
+MUS,"Mauritius",2023,1.4
+MUS,"Mauritius",2022,1.33
+MEX,"Mexico",2024,1.892
+MEX,"Mexico",2023,1.91
+MEX,"Mexico",2022,1.94
+FSM,"Micronesia, Fed. Sts.",2024,2.743
+FSM,"Micronesia, Fed. Sts.",2023,2.748
+FSM,"Micronesia, Fed. Sts.",2022,2.785
+MDA,"Moldova",2024,1.726
+MDA,"Moldova",2023,1.731
+MDA,"Moldova",2022,1.694
+MCO,"Monaco",2024,2.102
+MCO,"Monaco",2023,2.11
+MCO,"Monaco",2022,2.114
+MNG,"Mongolia",2024,2.5
+MNG,"Mongolia",2023,2.7
+MNG,"Mongolia",2022,2.7
+MNE,"Montenegro",2024,1.8
+MNE,"Montenegro",2023,1.74
+MNE,"Montenegro",2022,1.8
+MAR,"Morocco",2024,2.208
+MAR,"Morocco",2023,2.23
+MAR,"Morocco",2022,2.256
+MOZ,"Mozambique",2024,4.69
+MOZ,"Mozambique",2023,4.763
+MOZ,"Mozambique",2022,4.84
+MMR,"Myanmar",2024,2.098
+MMR,"Myanmar",2023,2.115
+MMR,"Myanmar",2022,2.131
+NAM,"Namibia",2024,3.211
+NAM,"Namibia",2023,3.212
+NAM,"Namibia",2022,3.248
+NRU,"Naoero",2024,3.29
+NRU,"Naoero",2023,3.331
+NRU,"Naoero",2022,3.379
+NPL,"Nepal",2024,1.961
+NPL,"Nepal",2023,1.984
+NPL,"Nepal",2022,2.002
+NLD,"Netherlands",2024,1.43
+NLD,"Netherlands",2023,1.43
+NLD,"Netherlands",2022,1.49
+NCL,"New Caledonia",2024,1.964
+NCL,"New Caledonia",2023,1.98
+NCL,"New Caledonia",2022,1.998
+NZL,"New Zealand",2024,1.57
+NZL,"New Zealand",2023,1.57
+NZL,"New Zealand",2022,1.67
+NIC,"Nicaragua",2024,2.206
+NIC,"Nicaragua",2023,2.218
+NIC,"Nicaragua",2022,2.24
+NER,"Niger",2024,5.935
+NER,"Niger",2023,6.061
+NER,"Niger",2022,6.135
+NGA,"Nigeria",2024,4.382
+NGA,"Nigeria",2023,4.482
+NGA,"Nigeria",2022,4.552
+MKD,"North Macedonia",2024,1.4
+MKD,"North Macedonia",2023,1.5
+MKD,"North Macedonia",2022,1.6
+MNP,"Northern Mariana Islands",2024,2.324
+MNP,"Northern Mariana Islands",2023,2.348
+MNP,"Northern Mariana Islands",2022,2.388
+NOR,"Norway",2024,1.45
+NOR,"Norway",2023,1.4
+NOR,"Norway",2022,1.41
+OMN,"Oman",2024,2.508
+OMN,"Oman",2023,2.525
+OMN,"Oman",2022,2.449
+PAK,"Pakistan",2024,3.547
+PAK,"Pakistan",2023,3.605
+PAK,"Pakistan",2022,3.662
+PLW,"Palau",2024,1.883
+PLW,"Palau",2023,1.907
+PLW,"Palau",2022,1.927
+PAN,"Panama",2024,2.106
+PAN,"Panama",2023,2.119
+PAN,"Panama",2022,2.139
+PNG,"Papua New Guinea",2024,3.072
+PNG,"Papua New Guinea",2023,3.099
+PNG,"Papua New Guinea",2022,3.165
+PRY,"Paraguay",2024,2.416
+PRY,"Paraguay",2023,2.422
+PRY,"Paraguay",2022,2.444
+PER,"Peru",2024,1.965
+PER,"Peru",2023,1.98
+PER,"Peru",2022,2.004
+PHL,"Philippines",2024,1.894
+PHL,"Philippines",2023,1.916
+PHL,"Philippines",2022,1.929
+POL,"Poland",2024,1.14
+POL,"Poland",2023,1.2
+POL,"Poland",2022,1.29
+PRT,"Portugal",2024,1.41
+PRT,"Portugal",2023,1.45
+PRT,"Portugal",2022,1.43
+PRI,"Puerto Rico (US)",2024,0.92
+PRI,"Puerto Rico (US)",2023,0.92
+PRI,"Puerto Rico (US)",2022,0.914
+QAT,"Qatar",2024,1.717
+QAT,"Qatar",2023,1.729
+QAT,"Qatar",2022,1.739
+ROU,"Romania",2024,1.39
+ROU,"Romania",2023,1.54
+ROU,"Romania",2022,1.71
+RUS,"Russian Federation",2024,1.418
+RUS,"Russian Federation",2023,1.41
+RUS,"Russian Federation",2022,1.416
+RWA,"Rwanda",2024,3.645
+RWA,"Rwanda",2023,3.698
+RWA,"Rwanda",2022,3.778
+WSM,"Samoa",2024,3.801
+WSM,"Samoa",2023,3.829
+WSM,"Samoa",2022,3.883
+SMR,"San Marino",2024,1.158
+SMR,"San Marino",2023,1.149
+SMR,"San Marino",2022,1.136
+STP,"Sao Tome and Principe",2024,3.596
+STP,"Sao Tome and Principe",2023,3.644
+STP,"Sao Tome and Principe",2022,3.695
+SAU,"Saudi Arabia",2024,2.308
+SAU,"Saudi Arabia",2023,2.28
+SAU,"Saudi Arabia",2022,2.14
+SEN,"Senegal",2024,3.765
+SEN,"Senegal",2023,3.818
+SEN,"Senegal",2022,3.864
+SRB,"Serbia",2024,1.64
+SRB,"Serbia",2023,1.62
+SRB,"Serbia",2022,1.59
+SYC,"Seychelles",2024,1.85
+SYC,"Seychelles",2023,2.18
+SYC,"Seychelles",2022,2.2
+SLE,"Sierra Leone",2024,3.703
+SLE,"Sierra Leone",2023,3.791
+SLE,"Sierra Leone",2022,3.876
+SGP,"Singapore",2024,0.97
+SGP,"Singapore",2023,0.97
+SGP,"Singapore",2022,1.04
+SXM,"Sint Maarten (Dutch part)",2024,1.44
+SXM,"Sint Maarten (Dutch part)",2023,1.447
+SXM,"Sint Maarten (Dutch part)",2022,1.453
+SVK,"Slovak Republic",2024,1.46
+SVK,"Slovak Republic",2023,1.49
+SVK,"Slovak Republic",2022,1.57
+SVN,"Slovenia",2024,1.52
+SVN,"Slovenia",2023,1.51
+SVN,"Slovenia",2022,1.55
+SLB,"Solomon Islands",2024,3.513
+SLB,"Solomon Islands",2023,3.557
+SLB,"Solomon Islands",2022,3.62
+SOM,"Somalia, Fed. Rep.",2024,6.013
+SOM,"Somalia, Fed. Rep.",2023,6.132
+SOM,"Somalia, Fed. Rep.",2022,6.255
+ZAF,"South Africa",2024,2.205
+ZAF,"South Africa",2023,2.216
+ZAF,"South Africa",2022,2.227
+SSD,"South Sudan",2024,3.785
+SSD,"South Sudan",2023,3.864
+SSD,"South Sudan",2022,3.964
+ESP,"Spain",2024,1.1
+ESP,"Spain",2023,1.12
+ESP,"Spain",2022,1.16
+LKA,"Sri Lanka",2024,1.952
+LKA,"Sri Lanka",2023,1.974
+LKA,"Sri Lanka",2022,1.984
+KNA,"St. Kitts and Nevis",2024,1.526
+KNA,"St. Kitts and Nevis",2023,1.505
+KNA,"St. Kitts and Nevis",2022,1.512
+LCA,"St. Lucia",2024,1.385
+LCA,"St. Lucia",2023,1.379
+LCA,"St. Lucia",2022,1.387
+MAF,"St. Martin (French part)",2024,2.673
+MAF,"St. Martin (French part)",2023,2.718
+MAF,"St. Martin (French part)",2022,2.763
+VCT,"St. Vincent and the Grenadines",2024,1.761
+VCT,"St. Vincent and the Grenadines",2023,1.775
+VCT,"St. Vincent and the Grenadines",2022,1.791
+SDN,"Sudan",2024,4.264
+SDN,"Sudan",2023,4.323
+SDN,"Sudan",2022,4.384
+SUR,"Suriname",2024,2.231
+SUR,"Suriname",2023,2.249
+SUR,"Suriname",2022,2.274
+SWE,"Sweden",2024,1.43
+SWE,"Sweden",2023,1.45
+SWE,"Sweden",2022,1.53
+CHE,"Switzerland",2024,1.29
+CHE,"Switzerland",2023,1.33
+CHE,"Switzerland",2022,1.39
+SYR,"Syrian Arab Republic",2024,2.7
+SYR,"Syrian Arab Republic",2023,2.712
+SYR,"Syrian Arab Republic",2022,2.746
+TJK,"Tajikistan",2024,3.036
+TJK,"Tajikistan",2023,3.072
+TJK,"Tajikistan",2022,3.127
+TZA,"Tanzania",2024,4.541
+TZA,"Tanzania",2023,4.606
+TZA,"Tanzania",2022,4.671
+THA,"Thailand",2024,1.204
+THA,"Thailand",2023,1.212
+THA,"Thailand",2022,1.221
+TLS,"Timor-Leste",2024,2.627
+TLS,"Timor-Leste",2023,2.707
+TLS,"Timor-Leste",2022,2.801
+TGO,"Togo",2024,4.121673
+TGO,"Togo",2023,4.192401
+TGO,"Togo",2022,4.253183
+TON,"Tonga",2024,3.1
+TON,"Tonga",2023,3.129
+TON,"Tonga",2022,3.171
+TTO,"Trinidad and Tobago",2024,1.536
+TTO,"Trinidad and Tobago",2023,1.532
+TTO,"Trinidad and Tobago",2022,1.544
+TUN,"Tunisia",2024,1.818
+TUN,"Tunisia",2023,1.832
+TUN,"Tunisia",2022,1.847
+TUR,"Turkiye",2024,1.48
+TUR,"Turkiye",2023,1.51
+TUR,"Turkiye",2022,1.63
+TKM,"Turkmenistan",2024,2.661
+TKM,"Turkmenistan",2023,2.69
+TKM,"Turkmenistan",2022,2.728
+TCA,"Turks and Caicos Islands",2024,1.452
+TCA,"Turks and Caicos Islands",2023,1.463
+TCA,"Turks and Caicos Islands",2022,1.477
+TUV,"Tuvalu",2024,3.174
+TUV,"Tuvalu",2023,3.208
+TUV,"Tuvalu",2022,3.244
+UGA,"Uganda",2024,4.165
+UGA,"Uganda",2023,4.283
+UGA,"Uganda",2022,4.388
+UKR,"Ukraine",2024,0.988
+UKR,"Ukraine",2023,0.977
+UKR,"Ukraine",2022,0.897
+ARE,"United Arab Emirates",2024,1.213
+ARE,"United Arab Emirates",2023,1.2
+ARE,"United Arab Emirates",2022,1.148
+GBR,"United Kingdom",2024,1.551
+GBR,"United Kingdom",2023,1.56
+GBR,"United Kingdom",2022,1.56
+USA,"United States",2024,1.6265
+USA,"United States",2023,1.6165
+USA,"United States",2022,1.6565
+URY,"Uruguay",2024,1.397
+URY,"Uruguay",2023,1.409
+URY,"Uruguay",2022,1.425
+UZB,"Uzbekistan",2024,3.486
+UZB,"Uzbekistan",2023,3.5
+UZB,"Uzbekistan",2022,3.396
+VUT,"Vanuatu",2024,3.569
+VUT,"Vanuatu",2023,3.596
+VUT,"Vanuatu",2022,3.647
+VEN,"Venezuela, RB",2024,2.077
+VEN,"Venezuela, RB",2023,2.079
+VEN,"Venezuela, RB",2022,2.088
+VNM,"Viet Nam",2024,1.895
+VNM,"Viet Nam",2023,1.913
+VNM,"Viet Nam",2022,1.927
+VIR,"Virgin Islands (U.S.)",2024,1.97
+VIR,"Virgin Islands (U.S.)",2023,1.98
+VIR,"Virgin Islands (U.S.)",2022,2
+PSE,"West Bank and Gaza",2024,3.25
+PSE,"West Bank and Gaza",2023,3.311
+PSE,"West Bank and Gaza",2022,3.375
+YEM,"Yemen, Rep.",2024,4.499
+YEM,"Yemen, Rep.",2023,4.59
+YEM,"Yemen, Rep.",2022,4.593
+ZMB,"Zambia",2024,4.036
+ZMB,"Zambia",2023,4.101
+ZMB,"Zambia",2022,4.175
+ZWE,"Zimbabwe",2024,3.674
+ZWE,"Zimbabwe",2023,3.724
+ZWE,"Zimbabwe",2022,3.767

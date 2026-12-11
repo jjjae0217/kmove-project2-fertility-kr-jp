@@ -1,0 +1,112 @@
+table fact_model_metrics
+	lineageTag: a679a65f-42a7-47ed-9012-859b9e33af8a
+
+	measure 'RMSE 값' = AVERAGE(fact_model_metrics[RMSE])
+		formatString: 0.000
+		lineageTag: 96f8c2ac-01fc-4eb0-a67f-b01789de06ff
+
+	measure 'R2 값' = AVERAGE(fact_model_metrics[R2])
+		formatString: 0.00
+		lineageTag: 57bc209a-355a-4499-a7cf-6e84fef21fb9
+
+	measure 'XGBoost 오차 개선율(나이브 대비)' = 1 - DIVIDE(CALCULATE(AVERAGE(fact_model_metrics[RMSE]), fact_model_metrics[모델] = "XGBoost", fact_model_metrics[분석] = "모델B 내년 예측", fact_model_metrics[scope] = "ALL"), CALCULATE(AVERAGE(fact_model_metrics[RMSE]), fact_model_metrics[모델] = "나이브(올해=내년)", fact_model_metrics[분석] = "모델B 내년 예측", fact_model_metrics[scope] = "ALL"))
+		formatString: 0.0%
+		lineageTag: ec3ba795-1d5c-4e5d-84d2-7aa0084a1277
+
+	column 분석
+		dataType: string
+		lineageTag: 196ad060-3c68-4d08-ae5f-9772f043bf31
+		summarizeBy: none
+		sourceColumn: analysis
+
+		annotation SummarizationSetBy = Automatic
+
+	column 검증방식
+		dataType: string
+		lineageTag: d72aab5d-7cbc-4b76-89c3-b62b8f491e88
+		summarizeBy: none
+		sourceColumn: validation
+
+		annotation SummarizationSetBy = Automatic
+
+	column 모델
+		dataType: string
+		lineageTag: 22bb782a-b201-4323-9f5f-94aa32dac8dc
+		summarizeBy: none
+		sourceColumn: model
+
+		annotation SummarizationSetBy = Automatic
+
+	column scope
+		dataType: string
+		lineageTag: 96dd8cb9-81d8-4e43-89ff-eb5b7077676e
+		summarizeBy: none
+		sourceColumn: scope
+
+		annotation SummarizationSetBy = Automatic
+
+	column RMSE
+		dataType: double
+		lineageTag: 49f9801f-cff4-418f-99f8-79dcce99ff8e
+		summarizeBy: sum
+		sourceColumn: RMSE
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column MAE
+		dataType: double
+		lineageTag: ec6d4e20-a57e-45a2-9c48-c105061c855b
+		summarizeBy: sum
+		sourceColumn: MAE
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column R2
+		dataType: double
+		lineageTag: a948da4f-c1cd-40ab-8749-f199424d4901
+		summarizeBy: sum
+		sourceColumn: R2
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 범위 = SWITCH(fact_model_metrics[scope], "ALL", "전체", "KR", "한국", "JP", "일본", fact_model_metrics[scope])
+		dataType: string
+		lineageTag: 74d922bf-384a-43a4-b5a0-1b9d18c57215
+		summarizeBy: none
+		sortByColumn: '범위 정렬'
+
+	column '범위 정렬' = SWITCH(fact_model_metrics[scope], "ALL", 1, "KR", 2, "JP", 3, 9)
+		dataType: int64
+		lineageTag: ea47e761-8917-4fa3-951d-61093809406e
+		summarizeBy: none
+
+	column '모델 정렬' = SWITCH(fact_model_metrics[모델], "나이브(올해=내년)", 1, "선형회귀", 2, "랜덤포레스트", 3, "XGBoost", 4, "ETS(감쇠추세)", 5, "ARIMA", 6, "앙상블 평균", 7, 9)
+		dataType: int64
+		lineageTag: 0775acb5-4f5c-4b69-b479-75b2cdecb9aa
+		summarizeBy: none
+
+	column 모델명 = fact_model_metrics[모델]
+		dataType: string
+		lineageTag: e0d51840-43e0-4d03-832e-8b4a87d3738d
+		summarizeBy: none
+		sortByColumn: '모델 정렬'
+
+	partition fact_model_metrics = m
+		mode: import
+		source =
+				let
+				  소스 = Excel.Workbook(File.Contents("C:\Users\user\Desktop\한일출산율_ML프로젝트\powerbi\fertility_powerbi_data.xlsx"), null, true),
+				  #"탐색 1" = 소스{[Item = "fact_model_metrics", Kind = "Sheet"]}[Data],
+				  #"승격된 헤더" = Table.PromoteHeaders(#"탐색 1", [PromoteAllScalars = true]),
+				  #"변경된 열 유형" = Table.TransformColumnTypes(#"승격된 헤더", {{"analysis", type text}, {"validation", type text}, {"model", type text}, {"scope", type text}, {"RMSE", type number}, {"MAE", type number}, {"R2", type number}}, "ko")
+				in
+				  #"변경된 열 유형"
+
+	annotation PBI_ResultType = Table
+

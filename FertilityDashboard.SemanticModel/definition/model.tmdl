@@ -1,0 +1,26 @@
+model Model
+	culture: ko-KR
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: ko-KR
+	valueFilterBehavior: independent
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 1
+
+annotation PBI_QueryOrder = ["dim_region","fact_region_year","fact_national_tfr","fact_feature_importance","fact_forecast_region","fact_model_metrics","fact_backtest_region","fact_shap_points"]
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table dim_region
+ref table fact_region_year
+ref table fact_national_tfr
+ref table fact_feature_importance
+ref table fact_forecast_region
+ref table fact_model_metrics
+ref table fact_backtest_region
+ref table fact_shap_points
+
+ref cultureInfo ko-KR
+

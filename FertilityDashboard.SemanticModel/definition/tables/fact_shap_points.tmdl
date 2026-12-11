@@ -1,0 +1,77 @@
+table fact_shap_points
+	lineageTag: bf7082cb-3910-4629-8bdb-407782789420
+
+	column region_id
+		dataType: string
+		lineageTag: cf1ea330-b96d-44fa-b069-2a35d3cc3823
+		summarizeBy: none
+		sourceColumn: region_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column country
+		dataType: string
+		lineageTag: 68c76bfd-a00d-4091-af50-da4abebc4216
+		summarizeBy: none
+		sourceColumn: country
+
+		annotation SummarizationSetBy = Automatic
+
+	column 연도
+		dataType: int64
+		formatString: 0
+		lineageTag: 87a9c062-4733-4763-ba1a-e4357ee8aebe
+		summarizeBy: none
+		sourceColumn: year
+
+		annotation SummarizationSetBy = Automatic
+
+	column feature
+		dataType: string
+		lineageTag: b8ec94a9-a239-4487-a7c1-95af8f06a417
+		summarizeBy: none
+		sourceColumn: feature
+
+		annotation SummarizationSetBy = Automatic
+
+	column 변수
+		dataType: string
+		lineageTag: 998bde34-b829-46b3-a548-dde5a7c47447
+		summarizeBy: none
+		sourceColumn: feature_ko
+
+		annotation SummarizationSetBy = Automatic
+
+	column 변수값
+		dataType: double
+		lineageTag: af474498-4342-4723-9441-4112b1b91444
+		summarizeBy: sum
+		sourceColumn: feature_value
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column SHAP값
+		dataType: double
+		lineageTag: 92c6d6f4-1f67-4a8a-a6bc-d7e37f65ac1a
+		summarizeBy: sum
+		sourceColumn: shap_value
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition fact_shap_points = m
+		mode: import
+		source =
+				let
+				  소스 = Excel.Workbook(File.Contents("C:\Users\user\Desktop\한일출산율_ML프로젝트\powerbi\fertility_powerbi_data.xlsx"), null, true),
+				  #"탐색 1" = 소스{[Item = "fact_shap_points", Kind = "Sheet"]}[Data],
+				  #"승격된 헤더" = Table.PromoteHeaders(#"탐색 1", [PromoteAllScalars = true]),
+				  #"변경된 열 유형" = Table.TransformColumnTypes(#"승격된 헤더", {{"region_id", type text}, {"country", type text}, {"year", Int64.Type}, {"feature", type text}, {"feature_ko", type text}, {"feature_value", type number}, {"shap_value", type number}}, "ko")
+				in
+				  #"변경된 열 유형"
+
+	annotation PBI_ResultType = Table
+

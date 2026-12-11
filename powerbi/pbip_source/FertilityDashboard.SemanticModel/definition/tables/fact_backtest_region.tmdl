@@ -1,0 +1,81 @@
+table fact_backtest_region
+	lineageTag: 2d1a53ab-b939-428e-8438-9ba8079340c8
+
+	column region_id
+		dataType: string
+		lineageTag: 0eab077e-719c-4f8e-ba99-99743eb10dde
+		summarizeBy: none
+		sourceColumn: region_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column country
+		dataType: string
+		lineageTag: caa67582-a9ef-43e6-a452-89677c8de320
+		summarizeBy: none
+		sourceColumn: country
+
+		annotation SummarizationSetBy = Automatic
+
+	column '예측연도'
+		dataType: int64
+		formatString: 0
+		lineageTag: 8c8117ec-c980-4a94-b913-a8168e2fbe14
+		summarizeBy: none
+		sourceColumn: target_year
+
+		annotation SummarizationSetBy = Automatic
+
+	column actual
+		dataType: double
+		lineageTag: 9f15d272-5af1-48d2-a79a-92166991f584
+		summarizeBy: sum
+		sourceColumn: actual
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column pred_naive
+		dataType: double
+		lineageTag: bbe64813-e1be-428b-a829-2b843079f7d8
+		summarizeBy: sum
+		sourceColumn: pred_naive
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column pred_linear
+		dataType: double
+		lineageTag: 7e0bb4c8-4210-4feb-9283-bbfd54550a04
+		summarizeBy: sum
+		sourceColumn: pred_linear
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column pred_xgb
+		dataType: double
+		lineageTag: 06123ba9-ad4d-4764-955f-0084195361ca
+		summarizeBy: sum
+		sourceColumn: pred_xgb
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	partition fact_backtest_region = m
+		mode: import
+		source =
+				let
+				  소스 = Excel.Workbook(File.Contents("C:\Users\user\Desktop\한일출산율_ML프로젝트\powerbi\fertility_powerbi_data.xlsx"), null, true),
+				  #"탐색 1" = 소스{[Item = "fact_backtest_region", Kind = "Sheet"]}[Data],
+				  #"승격된 헤더" = Table.PromoteHeaders(#"탐색 1", [PromoteAllScalars = true]),
+				  #"변경된 열 유형" = Table.TransformColumnTypes(#"승격된 헤더", {{"region_id", type text}, {"country", type text}, {"target_year", Int64.Type}, {"actual", type number}, {"pred_naive", type number}, {"pred_linear", type number}, {"pred_xgb", type number}}, "ko")
+				in
+				  #"변경된 열 유형"
+
+	annotation PBI_ResultType = Table
+

@@ -1,0 +1,11 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/gitIntegration/platformProperties/2.0.0/schema.json",
+  "metadata": {
+    "type": "SemanticModel",
+    "displayName": "FertilityDashboard"
+  },
+  "config": {
+    "version": "2.0",
+    "logicalId": "acee1977-91c0-404b-97e5-f572406d21d3"
+  }
+}

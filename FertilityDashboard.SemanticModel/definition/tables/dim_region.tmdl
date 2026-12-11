@@ -1,0 +1,91 @@
+table dim_region
+	lineageTag: 6190c88b-f4ec-479a-9be0-2b3bbe41c426
+
+	column region_id
+		dataType: string
+		lineageTag: 316bb02e-8cf5-4d4c-9ead-9a4dd315da78
+		summarizeBy: none
+		sourceColumn: region_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column country
+		dataType: string
+		lineageTag: 43137f15-5283-4dd2-9940-77efcfb73fa0
+		summarizeBy: none
+		sourceColumn: country
+
+		annotation SummarizationSetBy = Automatic
+
+	column 국가
+		dataType: string
+		lineageTag: 4ef3f8c4-c7c9-4f57-bc8c-1f171e22bb30
+		summarizeBy: none
+		sourceColumn: country_name
+		sortByColumn: country_sort
+
+		annotation SummarizationSetBy = Automatic
+
+	column country_sort
+		dataType: int64
+		formatString: 0
+		lineageTag: 6040d3bf-a46e-4436-ae5d-536bae27604c
+		summarizeBy: none
+		sourceColumn: country_sort
+
+		annotation SummarizationSetBy = Automatic
+
+	column code
+		dataType: int64
+		formatString: 0
+		lineageTag: 30eae46c-95f2-4af0-a9f3-38a15154e3e3
+		summarizeBy: none
+		sourceColumn: code
+
+		annotation SummarizationSetBy = Automatic
+
+	column 지역
+		dataType: string
+		lineageTag: 81c7b195-71fc-49af-aa38-4e3d6d4f4de1
+		summarizeBy: none
+		sourceColumn: name_ko
+
+		annotation SummarizationSetBy = Automatic
+
+	column 영문명
+		dataType: string
+		lineageTag: 1889314b-f02f-4b24-b1ad-eea8e0423af0
+		summarizeBy: none
+		sourceColumn: name_en
+
+		annotation SummarizationSetBy = Automatic
+
+	column 현지명
+		dataType: string
+		lineageTag: f05581c0-6642-4403-8976-541b187ed0d3
+		summarizeBy: none
+		sourceColumn: name_local
+
+		annotation SummarizationSetBy = Automatic
+
+	column 권역
+		dataType: string
+		lineageTag: 477a0389-1a84-410f-8516-d2bc4017ffa7
+		summarizeBy: none
+		sourceColumn: area_group
+
+		annotation SummarizationSetBy = Automatic
+
+	partition dim_region = m
+		mode: import
+		source =
+				let
+				  소스 = Excel.Workbook(File.Contents("C:\Users\user\Desktop\한일출산율_ML프로젝트\powerbi\fertility_powerbi_data.xlsx"), null, true),
+				  #"탐색 1" = 소스{[Item = "dim_region", Kind = "Sheet"]}[Data],
+				  #"승격된 헤더" = Table.PromoteHeaders(#"탐색 1", [PromoteAllScalars = true]),
+				  #"변경된 열 유형" = Table.TransformColumnTypes(#"승격된 헤더", {{"region_id", type text}, {"country", type text}, {"country_name", type text}, {"country_sort", Int64.Type}, {"code", Int64.Type}, {"name_ko", type text}, {"name_en", type text}, {"name_local", type text}, {"area_group", type text}}, "ko")
+				in
+				  #"변경된 열 유형"
+
+	annotation PBI_ResultType = Table
+

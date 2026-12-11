@@ -1,0 +1,190 @@
+table fact_region_year
+	lineageTag: 564cd07a-304d-4bed-bc6e-0ec9950e9014
+
+	measure '평균 합계출산율' = AVERAGE(fact_region_year[합계출산율])
+		formatString: 0.00
+		lineageTag: 836595f1-a593-424d-8b54-b840ce42941e
+
+	measure '평균 조혼인율' = AVERAGE(fact_region_year[조혼인율])
+		formatString: 0.0
+		lineageTag: 95a9d39b-f0f0-42f0-a4bd-76290d3cb7df
+
+	measure '평균 여성 초혼연령' = AVERAGE(fact_region_year[여성 초혼연령])
+		formatString: 0.0
+		lineageTag: 2efd0346-5e8e-46f7-95d5-53569559aadb
+
+	column region_id
+		dataType: string
+		lineageTag: 12bbb6ad-bef9-419c-8a4c-5bfd5d1e30ca
+		summarizeBy: none
+		sourceColumn: region_id
+
+		annotation SummarizationSetBy = Automatic
+
+	column '연도'
+		dataType: int64
+		formatString: 0
+		lineageTag: 38f72e3b-7188-40f7-9760-34e969324c82
+		summarizeBy: none
+		sourceColumn: year
+
+		annotation SummarizationSetBy = Automatic
+
+	column '합계출산율'
+		dataType: double
+		lineageTag: f6012b18-8202-4e68-a52f-a2564a7dd39c
+		summarizeBy: sum
+		sourceColumn: tfr
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column '출생아수'
+		dataType: int64
+		formatString: 0
+		lineageTag: d45944eb-ce20-49bf-a1b2-1d902a4009ab
+		summarizeBy: sum
+		sourceColumn: births
+
+		annotation SummarizationSetBy = Automatic
+
+	column '인구'
+		dataType: double
+		lineageTag: 8436caeb-841b-47e2-92d6-5b71d9a29bdf
+		summarizeBy: sum
+		sourceColumn: population
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column '조혼인율'
+		dataType: double
+		lineageTag: 9a82d819-a8d9-4105-b8b6-92226fe9743c
+		summarizeBy: sum
+		sourceColumn: marriage_rate
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column '여성 초혼연령'
+		dataType: double
+		lineageTag: b6966f37-4fc3-45ca-94a7-5bed23b4260b
+		summarizeBy: sum
+		sourceColumn: fm_age_f
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column '65세이상 비율'
+		dataType: double
+		lineageTag: 930d160a-9ab0-40e8-8f69-063862cee0a6
+		summarizeBy: sum
+		sourceColumn: aged_share
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column '인구밀도'
+		dataType: double
+		lineageTag: 2bf769e7-4c4b-4544-88c0-169b77edcc7b
+		summarizeBy: sum
+		sourceColumn: density
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column '순이동률'
+		dataType: double
+		lineageTag: c732ad8c-c466-4446-8193-b046af06693e
+		summarizeBy: sum
+		sourceColumn: net_mig_rate
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column '상대소득'
+		dataType: double
+		lineageTag: cf810f45-21b2-4653-8c19-0876b61cfa71
+		summarizeBy: sum
+		sourceColumn: income_rel
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column '보육시설(인구만명당)'
+		dataType: double
+		lineageTag: 502bec5a-c73c-44db-8418-a8d486050c92
+		summarizeBy: sum
+		sourceColumn: daycare_per10k
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column '여성고용률'
+		dataType: double
+		lineageTag: 81a0e639-b987-4cd5-8f7e-4d55ae91c59c
+		summarizeBy: sum
+		sourceColumn: female_emp_rate
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column '사교육비'
+		dataType: double
+		lineageTag: 5f92212d-22b3-43b0-be67-a25e3f1bc002
+		summarizeBy: sum
+		sourceColumn: private_edu
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column '주택가격상승률'
+		dataType: double
+		lineageTag: 3dc73f54-886e-42f4-b084-4d87f0dca4d8
+		summarizeBy: sum
+		sourceColumn: house_price_growth
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column '유효구인배율'
+		dataType: double
+		lineageTag: e11a60fb-d58a-444a-b5ce-6da51f6c416f
+		summarizeBy: none
+		sourceColumn: job_ratio
+
+		annotation SummarizationSetBy = Automatic
+
+	column '보육대기아동(아동만명당)'
+		dataType: double
+		lineageTag: 5a447dc5-2b6d-48bd-bf4f-fd117100eae8
+		summarizeBy: none
+		sourceColumn: waitlist_per10k_child
+
+		annotation SummarizationSetBy = Automatic
+
+	partition fact_region_year = m
+		mode: import
+		source =
+				let
+				  소스 = Excel.Workbook(File.Contents("C:\Users\user\Desktop\한일출산율_ML프로젝트\powerbi\fertility_powerbi_data.xlsx"), null, true),
+				  #"탐색 1" = 소스{[Item = "fact_region_year", Kind = "Sheet"]}[Data],
+				  #"승격된 헤더" = Table.PromoteHeaders(#"탐색 1", [PromoteAllScalars = true]),
+				  #"변경된 열 유형" = Table.TransformColumnTypes(#"승격된 헤더", {{"region_id", type text}, {"year", Int64.Type}, {"tfr", type number}, {"births", Int64.Type}, {"population", type number}, {"marriage_rate", type number}, {"fm_age_f", type number}, {"aged_share", type number}, {"density", type number}, {"net_mig_rate", type number}, {"income_rel", type number}, {"daycare_per10k", type number}, {"female_emp_rate", type number}, {"private_edu", type number}, {"house_price_growth", type number}, {"job_ratio", type number}, {"waitlist_per10k_child", type number}}, "ko")
+				in
+				  #"변경된 열 유형"
+
+	annotation PBI_ResultType = Table
+
